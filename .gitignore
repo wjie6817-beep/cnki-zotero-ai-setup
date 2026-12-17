@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local literature & databases (never commit personal papers or Zotero DB)
+*.pdf
+*.caj
+*.epub
+*.mobi
+*.sqlite
+*.sqlite*
+*.xpi
+*.exe
+
+# Secrets & local overrides
+.env
+*.local.json
+Backup-codes-*.txt
